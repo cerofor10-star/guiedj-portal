@@ -1,0 +1,50 @@
+// Tokens de diseño (paleta gob.mx / IMSS, tipografía y formas).
+:root {
+  color-scheme: light;
+
+
+  /* Primario guinda (MJL / gob.mx) */
+  --guinda: #9d2449;
+  --guinda-2: #b0355c;
+  --guinda-dark: #691c32;
+  --guinda-deep: #4c111f;
+  --guinda-bg: #f9eef1;
+
+  /* Institucional */
+  --gob-gold: #d4c19c;
+  --imss: #006847;
+  --imss-2: #0b6e57;
+  --gold: #bc955c;
+  --gold-bg: #faf5ec;
+
+  /* Superficies y texto */
+  --bg: #f4f5f7;
+  --surface: #ffffff;
+  --surface-2: #f8f9fb;
+  --line: #e4e7ec;
+  --line-soft: #eceef2;
+  --line-strong: #d0d5dd;
+  --ink: #1f2328;
+  --ink-2: #475467;
+  --ink-3: #667085;
+
+  /* Datos (gráficas) */
+  --bar: #2f7f6a;
+  --bar-soft: #cfe5dd;
+  --pA: #e34948; --pM: #eda100; --pB: #2a78d6; --pS: #a9aea9;
+  --sVen: #e34948; --sSin: #6250d6; --sPor: #eda100; --sTie: #2a78d6; --sCum: #008300; --sNP: #e87ba4;
+  --seq0: #eef4fb; --seq1: #cde2fb; --seq2: #9ec5f4; --seq3: #5598e7; --seq4: #256abf; --seq5: #104281;
+
+  /* Forma */
+  --r: 14px;
+  --r-md: 10px;
+  --r-sm: 8px;
+  --shadow: 0 1px 2px rgba(16, 24, 40, 0.04), 0 1px 3px rgba(16, 24, 40, 0.06);
+  --shadow-hover: 0 10px 24px rgba(16, 24, 40, 0.1);
+  --shadow-pop: 0 20px 48px rgba(16, 24, 40, 0.18);
+  --ring: 0 0 0 3px rgba(157, 36, 73, 0.16);
+  --hover-row: #fafbfc;
+
+  /* Altura de la barra del sistema (para los filtros fijos) */
+  --hdr: 63px;
+}

@@ -1,0 +1,308 @@
+// Barras gob.mx e IMSS y pie institucional.
+.gob-navbar {
+  background: var(--guinda-dark);
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+}
+
+.gob-in {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.gob-logo img {
+  display: block;
+  height: 34px;
+  width: auto;
+}
+
+.gob-links {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  a {
+    display: block;
+    padding: 16px 14px;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background 0.15s, color 0.15s;
+
+    &:hover,
+    &:focus-visible {
+      background: rgba(255, 255, 255, 0.12);
+      color: var(--gob-gold);
+    }
+  }
+}
+
+
+.imss-navbar {
+  background: #f4f7fc;
+  border-bottom: 1px solid #e3e8f2;
+  position: relative;
+  z-index: 40;
+}
+
+.imss-in {
+  height: 64px;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.imss-izq {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+
+  .vr {
+    width: 1px;
+    align-self: stretch;
+    margin: 14px 0;
+    background: #c9d0dd;
+  }
+}
+
+.navbar-title {
+  color: #2c2c2c;
+  font-size: 1.1rem;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.user-dd {
+  position: relative;
+}
+
+.user-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+.user-txt {
+  text-align: right;
+  margin-right: 8px;
+}
+
+.text-muted-nombre {
+  color: #374060;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 120%;
+}
+
+.text-muted-separador {
+  font-weight: 400;
+}
+
+.dropdown-card {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  width: 358px;
+  max-width: calc(100vw - 32px);
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+
+.dropdown-header-custom {
+  position: relative;
+  display: flex;
+  gap: 12px;
+  padding: 32px 24px 32px 16px;
+  background: #08865c;
+  color: #fff;
+
+  svg {
+    flex-shrink: 0;
+  }
+
+  .info-container {
+    flex: 1;
+    min-width: 0;
+    padding-right: 28px;
+  }
+
+  .nombre-perfil {
+    color: #ebeffb;
+    font-size: 15px;
+    line-height: 120%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .matricula {
+    color: #ebeffb;
+    font-size: 12px;
+  }
+
+  .valor-matricula {
+    color: #ebeffb;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 120%;
+  }
+
+  .btn-close-custom {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    display: flex;
+    background: none;
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+
+    &:hover {
+      opacity: 0.8;
+    }
+  }
+}
+
+.btn-logout {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  height: 52px;
+  padding: 0 24px;
+  color: #7781a5;
+  background: none;
+  border: 0;
+  border-top: 1px solid #eee;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.24px;
+
+  &:hover {
+    background: #f8f9fa;
+  }
+}
+
+// ---------- 4. Barra del sistema ----------
+header.top {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: #fff;
+  color: var(--ink);
+  border-bottom: 1px solid var(--line);
+  box-shadow: 0 2px 8px rgba(16, 24, 40, 0.06);
+}
+
+
+.main-footer {
+  background: #691c32;
+  color: #fff;
+  margin-top: 40px;
+  font-weight: 300;
+  font-size: 14px;
+  line-height: 136%;
+
+  h5 {
+    margin: 0 0 16px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+  }
+
+  p {
+    margin: 0 0 12px;
+  }
+
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  li {
+    margin-bottom: 8px;
+    line-height: 120%;
+  }
+
+  a {
+    color: #fff;
+    text-decoration: none;
+
+    &:hover,
+    &:focus {
+      color: #d4c19c;
+      text-decoration: underline;
+    }
+  }
+}
+
+.footer-grid {
+  max-width: 1440px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  padding: 30px 20px 24px;
+}
+
+.logo-footer img {
+  display: block;
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+}
+
+.footer-bottom {
+  background: #4c111f;
+  border-top: 4px solid #bc955c;
+  padding: 12px 20px;
+  font-size: 12px;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .hm {
+    display: none;
+  }
+
+  .gob-in {
+    padding: 0 14px;
+  }
+}

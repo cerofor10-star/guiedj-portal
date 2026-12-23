@@ -1,0 +1,7 @@
+/* Ecosistema Digital Jurídico IMSS — estilos globales (header/footer heredados de PXP y DOCE). */
+@use 'styles/tokens';
+@use 'styles/base';
+@use 'styles/institucional';
+@use 'styles/pxp';
+
+.contenedor { max-width: 1440px; margin: 0 auto; padding: 24px 20px; }
